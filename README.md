@@ -2,8 +2,7 @@
 
 A small chest-GUI shop for Paper servers: players buy and sell vanilla items for Vault money, and nothing can be stolen or duplicated through the menu.
 
-<!-- TODO before release: record docs/demo.gif (open /shop, buy, sell, under 15 s) and uncomment the next line -->
-<!-- ![demo](docs/demo.gif) -->
+![demo](docs/demo.gif)
 
 ## Features
 - `/shop` opens a menu with your categories; each category page shows up to 45 items with their prices.
