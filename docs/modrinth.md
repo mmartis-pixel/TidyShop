@@ -11,29 +11,28 @@ Copy the parts below into the Modrinth project form.
 
 ## Description (paste as the project body)
 
-TidyShop is a shop that stays out of your way: one command, a chest menu with your categories, and clear prices on every item.
+![TidyShop demo](https://raw.githubusercontent.com/mmartis-pixel/TidyShop/main/docs/demo.gif)
 
-**How players use it**
-- `/shop` opens the categories you defined.
-- Left-click buys 1, shift+left buys a stack.
-- Right-click sells 1, shift+right sells every clean piece they carry.
+TidyShop is a simple shop for servers that don't want to spend an evening configuring one. Players type `/shop`, pick a category and click an item. The price is right there in the tooltip.
 
-**Why it is safe**
-- Every click and drag in the menu is cancelled, so menu items can never be taken.
-- A purchase is all or nothing: not enough money or room means nothing happens.
-- If the economy refuses a payment, sold items go straight back to the player.
-- Renamed, enchanted or damaged items are never bought by accident.
-- Prices use exact decimals, so `0.1 x 64` is exactly `6.40`.
+## How it works
 
-**Easy to set up**
-- Commented `config.yml`: categories, icons, slots and prices.
-- Every text, including the item lore, in `messages.yml` with MiniMessage colors.
-- `/shop reload` applies changes without a restart; a typo only skips that one entry and the console tells you which.
+Left-click buys one, shift+left buys a full stack. Right-click sells one, shift+right sells all of that item in your inventory. That's all there is to learn.
 
-**Requirements:** Paper 26.3, Java 25, Vault or VaultUnlocked, and an economy plugin (for example EssentialsX).
+## Nothing gets duped or stolen
 
-**Permissions:** `tidyshop.use` (everyone, opens the shop), `tidyshop.admin` (operators, `/shop reload`).
+Every click and drag inside the menu is cancelled, so nobody can take items out of it. A purchase either goes through completely or not at all, you never end up paying for half a stack. If the economy plugin refuses a payment, the items go back to the player. Renamed, enchanted or damaged items are skipped when selling, so nobody loses their favourite sword by accident. Prices are exact decimals, so 0.1 × 64 really is 6.40.
 
-**Not included (yet):** paging (max 45 items per category), choosing an amount, `/sell` commands, custom items, per-category permissions, PlaceholderAPI.
+## Setting it up
 
-Source code, issues and full documentation: see the GitHub link on this page.
+Categories, icons, slots and prices go into `config.yml`, which has a comment on every option. All texts, item lore included, are in `messages.yml` with MiniMessage colours. After editing, run `/shop reload`. If something has a typo, only that one entry is skipped and the console tells you which.
+
+## Requirements
+
+Paper 26.3 with Java 25, Vault or VaultUnlocked, and an economy plugin such as EssentialsX.
+
+Permissions: `tidyshop.use` lets everyone open the shop, `tidyshop.admin` lets operators reload it.
+
+## Not there yet
+
+No paging (45 items per category at most), no amount picker, no `/sell` command, no custom items, no per-category permissions and no PlaceholderAPI. If you need one of these, open an issue on GitHub and let me know.
