@@ -3,7 +3,10 @@
 A small chest-GUI shop for Paper servers: players buy and sell vanilla items for Vault money, and nothing can be stolen or duplicated through the menu.
 
 ![demo](docs/demo.gif)
-## Download- [Hangar](https://hangar.papermc.io/mmartis/TidyShop) (recommended)- [GitHub Releases](https://github.com/mmartis-pixel/TidyShop/releases/latest)
+
+## Download
+- [Hangar](https://hangar.papermc.io/mmartis/TidyShop) (recommended)
+- [GitHub Releases](https://github.com/mmartis-pixel/TidyShop/releases/latest)
 
 ## Features
 - `/shop` opens a menu with your categories; each category page shows up to 45 items with their prices.
